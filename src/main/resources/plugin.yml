@@ -1,0 +1,9 @@
+name: GatePlugin
+version: 1.0.0
+main: com.example.gate.GatePlugin
+api-version: '1.21'
+author: ServerAdmin
+commands:
+  gate:
+    description: Create and control animated gates
+    usage: /gate <pos1|pos2|create|open|close|toggle|flip|link|delete> [name]
